@@ -2,6 +2,7 @@ class Students {
   int _marks;
 
   // getter
+  // ignore: unnecessary_getters_setters
   int get marks => _marks;
   set marks(int value) => _marks = value;
 
@@ -16,4 +17,5 @@ class Students {
 
 void main() {
   Students s1 = Students(marks: 101);
+  print(s1.marks);
 }
